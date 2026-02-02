@@ -1,0 +1,21 @@
+
+#ignore IDE
+vscode/
+idea/
+
+#django
+db.sqlite3
+*.log
+
+#environment variables
+.env
+
+#virtual env
+.venv
+env/
+venv/
+
+#python
+__pycache__/
+*.py[cod]
+*.pyo
